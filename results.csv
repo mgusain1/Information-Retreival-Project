@@ -1,0 +1,16 @@
+query_id,rank,document_id
+Q1,1,Madhur_1.html
+Q1,2,Madhur_2.html
+Q1,3,Madhur_10.html
+Q2,1,Madhur_10.html
+Q2,2,Madhur_1.html
+Q2,3,Madhur_2.html
+Q3,1,Madhur_1.html
+Q3,2,Madhur_2.html
+Q3,3,Madhur_4.html
+Q4,1,Madhur_1.html
+Q4,2,Madhur_2.html
+Q4,3,Madhur_10.html
+Q5,1,Madhur_1.html
+Q5,2,Madhur_2.html
+Q5,3,Madhur_10.html
