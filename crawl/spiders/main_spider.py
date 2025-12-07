@@ -5,8 +5,6 @@ from urllib.parse import urljoin
 
 class MadhurSpider(scrapy.Spider):
     name = "madhur_spider"
-
-    # FORCE SCRAPY TO LOAD PIPELINE EVEN WHEN USING runspider
     custom_settings = {
         'ITEM_PIPELINES': {
             'crawl.pipelines.SaveHTMLPipeline': 300,
