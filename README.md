@@ -14,25 +14,6 @@ A Jupyter notebook documenting the entire workflow
 The system follows the same architecture discussed in class:
 crawl → index → search → evaluate.
 
-Final/
-│
-├── crawl/
-│   ├── spiders/
-│   │   └── main_spider.py
-│   ├── pipelines.py
-│   ├── items.py
-│   ├── crawled_pages/        ← HTML pages saved here after crawling
-│
-├── index/
-│   └── build_index.py        ← Builds index.json
-│
-├── processor/
-│   ├── run_queries.py        ← Generates results.csv
-│   ├── queries.csv
-│
-├── Project_Notebook.ipynb
-├── results.csv
-
 How to Run the System
 1. Run the Web Crawler
 Running this command in the CLI ->  python -m scrapy runspider crawl/spiders/main_spider.py -a seed=https://en.wikipedia.org/wiki/Information_retrieval -a max_pages=9 -a max_depth=2
